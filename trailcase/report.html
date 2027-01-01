@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>TrailCase | Investigation queue</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101820;color:#edf4fc;font:16px/1.6 system-ui}
+main{width:min(900px,92%);margin:5vh auto}header{color:#68dfca;letter-spacing:.16em;font:bold 14px monospace}
+h1{font-size:clamp(28px,5vw,48px);margin:10px 0;letter-spacing:-.04em}
+aside,small,time,footer{color:#a7bace}small,time{display:block;font:14px/1.7 monospace;overflow-wrap:anywhere}
+nav{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 12px;align-items:center}
+input,select,details{background:#192633;border:1px solid #354756;color:inherit;border-radius:8px}
+input,select{font:inherit;padding:10px}input{flex:1;min-width:150px}details{margin:12px 0;overflow-wrap:anywhere}
+summary{cursor:pointer;padding:20px;font-weight:600}summary small{margin-top:8px}
+b{color:#ffbd78;margin-right:12px}[data-level=Critical] b{color:#ff929c}
+[data-level=Medium] b{color:#8bcaff}ol{margin:0 22px;list-style:none;padding:0 12px;border-left:2px solid #68dfca}
+li{margin:14px 0}p{padding:15px 22px;border-top:1px solid #354756;margin:0;color:#93e7d8}
+footer{font-size:14px;margin-top:28px}
+</style>
+<main><header>TRAILCASE / AWS CLOUDTRAIL</header><h1>Investigation queue</h1>
+<aside>@@stats@@</aside>
+<nav><input type="search" aria-label="Search evidence" placeholder="Search actor, event ID or action">
+<select aria-label="Severity"><option>All severities</option><option>Critical</option><option>High</option><option>Medium</option></select>
+<output aria-live="polite"></output></nav>
+<section>@@cases@@</section><footer>Open a case to inspect its timeline. Times are UTC. Correlations require analyst review.</footer></main>
+<script>
+const query=document.querySelector('input'), level=document.querySelector('select');
+function filter(){
+ let visible=0;
+ for(const card of document.querySelectorAll('details')){
+  card.hidden=(level.selectedIndex>0 && level.value!==card.dataset.level) ||
+   !card.textContent.toLowerCase().includes(query.value.trim().toLowerCase());
+  if(!card.hidden) visible++;
+ }
+ document.querySelector('output').textContent=visible?visible+' shown':'No matching cases';
+}
+query.oninput=level.onchange=filter;
+filter();
+</script></html>

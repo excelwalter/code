@@ -4,3 +4,7 @@ __pycache__/
 *.csv
 !sample.csv
 .env
+!trailcase/sample.json
+*.json.gz
+*.html
+!trailcase/report.html
