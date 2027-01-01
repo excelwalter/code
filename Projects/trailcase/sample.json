@@ -1,0 +1,164 @@
+{
+  "Records": [
+    {
+      "eventID": "demo-11",
+      "eventTime": "2026-12-01T09:21:00+00:00",
+      "recipientAccountId": "000000000000",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "eventName": "DescribeTrails",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "operator"
+      }
+    },
+    {
+      "eventID": "demo-10",
+      "eventTime": "2026-12-01T09:18:00+00:00",
+      "recipientAccountId": "000000000000",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateAccessKey",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "developer"
+      }
+    },
+    {
+      "eventID": "demo-09",
+      "eventTime": "2026-12-01T09:16:00+00:00",
+      "recipientAccountId": "000000000000",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "developer"
+      },
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      },
+      "additionalEventData": {
+        "MFAUsed": "Yes"
+      }
+    },
+    {
+      "eventID": "demo-08",
+      "eventTime": "2026-12-01T09:13:00+00:00",
+      "recipientAccountId": "000000000000",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "reviewer"
+      }
+    },
+    {
+      "eventID": "demo-07",
+      "eventTime": "2026-12-01T09:12:00+00:00",
+      "recipientAccountId": "000000000000",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "reviewer"
+      },
+      "errorCode": "AccessDenied"
+    },
+    {
+      "eventID": "demo-06",
+      "eventTime": "2026-12-01T09:11:00+00:00",
+      "recipientAccountId": "000000000000",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "reviewer"
+      },
+      "errorCode": "AccessDenied"
+    },
+    {
+      "eventID": "demo-05",
+      "eventTime": "2026-12-01T09:10:00+00:00",
+      "recipientAccountId": "000000000000",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "reviewer"
+      },
+      "errorCode": "AccessDenied"
+    },
+    {
+      "eventID": "demo-04",
+      "eventTime": "2026-12-01T09:09:00+00:00",
+      "recipientAccountId": "000000000000",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "eventName": "StopLogging",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "operator"
+      },
+      "requestParameters": {
+        "name": "DemoTrail"
+      }
+    },
+    {
+      "eventID": "demo-03",
+      "eventTime": "2026-12-01T09:06:00+00:00",
+      "recipientAccountId": "000000000000",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachRolePolicy",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "operator"
+      },
+      "requestParameters": {
+        "roleName": "DemoRole",
+        "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+      }
+    },
+    {
+      "eventID": "demo-02",
+      "eventTime": "2026-12-01T09:03:00+00:00",
+      "recipientAccountId": "000000000000",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateAccessKey",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "analyst"
+      },
+      "requestParameters": {
+        "userName": "analyst"
+      }
+    },
+    {
+      "eventID": "demo-01",
+      "eventTime": "2026-12-01T09:00:00+00:00",
+      "recipientAccountId": "000000000000",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "analyst"
+      },
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      },
+      "additionalEventData": {
+        "MFAUsed": "No"
+      }
+    },
+    {
+      "eventID": "demo-02",
+      "eventTime": "2026-12-01T09:03:00+00:00",
+      "recipientAccountId": "000000000000",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateAccessKey",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "analyst"
+      },
+      "requestParameters": {
+        "userName": "analyst"
+      }
+    }
+  ]
+}

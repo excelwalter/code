@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.json
+*.csv
+!sample.csv
+.env
+!trailcase/sample.json
+*.json.gz
+*.html
+!trailcase/report.html
